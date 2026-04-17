@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Friends</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #eaeaea;
+  justify: center;
+}
+
+.nav {
+  display: flex;
+  gap: 15px;
+  padding: 30px;
+  justify-content: center;
+}
+
+.nav a {
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: 1px solid black;
+  color: black;
+}
+
+.nav a.active {
+  background: black;
+  color: white;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 50px;
+}
+
+.card {
+  background: white;
+  padding: 10px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+img {
+  width: 100%;
+  border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="nav">
+  <a href="introduction.html">introduction</a>
+  <a href="about.html">all about me</a>
+  <a href="family.html">family</a>
+  <a href="friends.html" class="active">friends</a>
+  <a href="hobby.html">hobbies</a>
+</div>
+
+<div class="gallery">
+  <div class="card">
+    <img src="img/webcam.jpg">
+    <p>College Friends</p>
+  </div>
+
+  <div class="card">
+    <img src="img/pic1.jpeg">
+	<img src="img/pic2.jpeg">
+    <p>Childhood Friends</p>
+  </div>
+
+</div>
+
+</body>
+</html>

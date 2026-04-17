@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Introduction</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #eaeaea;
+}
+
+/* NAVBAR */
+.nav {
+  display: flex;
+  gap: 15px;
+  padding: 30px;
+  justify-content: center;
+}
+
+.nav a {
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: 1px solid black;
+  color: black;
+}
+
+.nav a.active {
+  background: black;
+  color: white;
+}
+
+/* CARD */
+.container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.id-card {
+  background: white;
+  width: 340px;
+  padding: 20px;
+  border-radius: 20px;
+  border-top: 20px solid #1f5fbf;
+  border-bottom: 20px solid #1f5fbf;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.id-card img {
+  width: 90px;
+  border-radius: 10px;
+}
+
+.flex {
+  display: flex;
+  gap: 20px;
+}
+
+/* STICKERS */
+.sticker {
+  position: absolute;
+  right: 200px;
+  top: 50px;
+  background: #f3d35c;
+  padding: 20px;
+  border-radius: 20px;
+  transform: rotate(10deg);
+  width: 220px;
+}
+
+.name-tag {
+  position: absolute;
+  right: 150px;
+  bottom: -30px;
+  background: red;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  transform: rotate(-10deg);
+}
+</style>
+</head>
+
+<body>
+
+<div class="nav">
+  <a href="introduction.html" class="active">introduction</a>
+  <a href="aboutme.html">all about me</a>
+  <a href="family.html">family</a>
+  <a href="friends.html">friends</a>
+  <a href="hobby.html">hobbies</a>
+</div>
+
+<div class="container">
+  <div class="id-card">
+    <div class="flex">
+      <img src="img/fotoprofil.jpeg" width>
+      <div>
+        <h2>STUDENT ID CARD</h2>
+        <p>Name: Nadya Naylaturrahmah</p>
+        <p>ID: 2507411051</p>
+        <p>Year: 2025</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sticker">
+    Hi there! I'm Nadya, an Informatics student. I love creating art and solving puzzles.
+  </div>
+
+  <div class="name-tag">
+    <strong>NADYA N.</strong>
+  </div>
+</div>
+
+</body>
+</html>
